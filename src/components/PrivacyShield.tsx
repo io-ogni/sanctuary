@@ -33,8 +33,8 @@ const protections: ProtectionCategory[] = [
     icon: <Brain className="w-4 h-4" />,
     title: "Memory Security",
     items: [
-      "10-pass secure wipe pattern",
-      "5-second periodic memory scrub",
+      "Only the last 14 words kept in RAM",
+      "Working copies cleared within seconds",
       "Wipe on page unload",
       "Wipe on tab/window blur"
     ]
@@ -89,11 +89,11 @@ const protections: ProtectionCategory[] = [
   },
   {
     icon: <Terminal className="w-4 h-4" />,
-    title: "DevTools Protection",
+    title: "DevTools Deterrent",
     items: [
-      "DevTools detection (desktop)",
-      "Immediate memory wipe",
-      "UI lockout overlay"
+      "DevTools-open detection (desktop)",
+      "Screen blanks + memory wipe when detected",
+      "Best-effort — the device is yours"
     ]
   },
   {
@@ -112,7 +112,7 @@ const protections: ProtectionCategory[] = [
       "14-word memory limit",
       "2-second inactivity fade",
       "30-char word limit",
-      "50-char total limit"
+      "100-char total limit"
     ]
   }
 ];
