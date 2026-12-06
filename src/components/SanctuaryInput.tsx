@@ -35,7 +35,7 @@ const SanctuaryInput = () => {
   const secureInputBuffer = useRef(new SecureBuffer(2048));
   const secureWordStore = useRef(new SecureWordStore(5));
 
-  // Keep visible words to max 7
+  // Keep visible words to max 14
   const MAX_VISIBLE_WORDS = 14;
   const INACTIVITY_TIMEOUT = 2000; // 2 seconds
   const WORD_FADE_DELAY = 650; // delay between each word fading (ms)
@@ -543,7 +543,7 @@ const SanctuaryInput = () => {
               return false;
             }
           }}
-          placeholder={hasEverTyped ? "" : "Start typing... your words will fade away, leaving only the last seven visible. Nothing is stored. Nothing is remembered."}
+          placeholder={hasEverTyped ? "" : "Start typing... your words will fade away, leaving only the last fourteen visible. Nothing is stored. Nothing is remembered."}
           className={"sanctuary-textarea relative z-10 min-h-[120px] md:min-h-[160px] select-none"}
           spellCheck={false}
           // CRITICAL: "search" tricks Safari into treating this as a search field
