@@ -27,10 +27,10 @@ const PrivacyModal = ({ open, onAccept }: PrivacyModalProps) => {
         onEscapeKeyDown={(e) => e.preventDefault()}
         aria-describedby={undefined}
       >
-        <DialogTitle className="sr-only">Welcome to The Sanctuary</DialogTitle>
+        <DialogTitle className="sr-only">Welcome to Write and Burn</DialogTitle>
         <div className="text-center py-2">
           <p className="sanctuary-subtitle mb-2">Welcome to</p>
-          <h2 className="sanctuary-title text-2xl mb-3">The Sanctuary</h2>
+          <h2 className="sanctuary-title text-2xl mb-3">Write and Burn</h2>
           
           {/* App description */}
           <p className="text-sm text-foreground/70 mb-6 max-w-xs mx-auto text-balance">

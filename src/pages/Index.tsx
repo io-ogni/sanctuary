@@ -45,7 +45,7 @@ const Index = () => {
               className="mb-8 text-center"
             >
               <p className="sanctuary-subtitle mb-3">A safe space to release</p>
-              <h1 className="sanctuary-title mb-6">The Sanctuary</h1>
+              <h1 className="sanctuary-title mb-6">Write and Burn</h1>
               <p className="sanctuary-description mx-auto max-w-lg text-balance">
                 Write what you cannot say. Watch your words dissolve into nothing. 
                 Only the last fourteen remain visible—then they too will fade after a moment of stillness.
