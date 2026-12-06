@@ -22,12 +22,14 @@
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
       <link rel="canonical" href="https://write-and-burn.ioana-ognibeni.eu/" />
     <meta property="og:url" content="https://write-and-burn.ioana-ognibeni.eu/" />
+      <!-- Pre-render fallback fades in only if the app has not mounted after 1.5s (slow/failed JS), so normal loads never flash it. -->
+    <style>@keyframes prerender-in{to{opacity:1}}.prerender{opacity:0;animation:prerender-in .3s ease-out 1.5s forwards}</style>
   </head>
 
   <body>
     <div id="root">
       <!-- Pre-render content: visible until React mounts and replaces #root. Mirrors the in-app copy; keep in sync. -->
-      <main style="max-width:44rem;margin:0 auto;padding:4rem 1.5rem;font-family:system-ui,-apple-system,sans-serif;line-height:1.6;color:inherit">
+      <main class="prerender" style="max-width:44rem;margin:0 auto;padding:4rem 1.5rem;font-family:system-ui,-apple-system,sans-serif;line-height:1.6;color:inherit">
         <p>A safe space to release</p>
         <h1>The Sanctuary</h1>
         <p>Write what you cannot say. Watch your words dissolve into nothing. Only your last few words stay visible — then they too fade after a moment of stillness.</p>
